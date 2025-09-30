@@ -5,6 +5,7 @@
 !/.gitignore
 !/Project/
 !/Project/**
+!/README.md
  
 # Previously ignored items (redundant now but kept for clarity)
 /ABS Syllabus_ Sustainability Analytics. _Ivan Savin.pdf
