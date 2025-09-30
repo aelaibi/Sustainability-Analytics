@@ -1,0 +1,26 @@
+# Ignore everything by default
+/*
+ 
+# But keep .gitignore and all contents of Project/
+!/.gitignore
+!/Project/
+!/Project/**
+ 
+# Previously ignored items (redundant now but kept for clarity)
+/ABS Syllabus_ Sustainability Analytics. _Ivan Savin.pdf
+/Asynchronuous
+/Asynchronuous.zip
+/Outlook-Imatge que-1.png
+/Outlook-Imatge que.png
+/SA Session 1 2025-1.pdf
+/SA Session 1 2025.pdf
+/SA Session 2 2025.pdf
+/SA Session 3 2025.pdf
+/SA Session 4 2025.pdf
+/SA Session final 2025.pdf
+/Session 2 materials
+/Session 2 materials.zip
+/materials session 3
+/materials session 3.zip
+/materials session 4
+/materials session 4.zip
